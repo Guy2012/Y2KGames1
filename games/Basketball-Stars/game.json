@@ -2,9 +2,6 @@
   "title": "Basketball Stars",
   "description": "basketball.",
   "tags": ["Arcade"],
-  "author": "null",
   "entry": "index.html",
-  "icon": "icon.png",
-  "aspect": "16/9",
-  ]
+  "aspect": "16/9"
 }
